@@ -1,0 +1,19 @@
+.card{background:#fff;border-radius:14px;border:1px solid #ebebeb;overflow:hidden;transition:transform 0.2s,box-shadow 0.2s;cursor:pointer}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.1)}
+.imgBox{height:180px;display:flex;align-items:center;justify-content:center;position:relative}
+.emoji{font-size:4.5rem}
+.tag{position:absolute;top:10px;left:10px;background:#e94560;color:#fff;font-size:0.65rem;font-weight:700;padding:3px 8px;border-radius:6px}
+.sale{background:#27ae60}
+.wishBtn{position:absolute;top:10px;right:10px;background:#fff;border:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.12)}
+.wishBtn i{color:#888;font-size:1rem}
+.wishBtn.active i,.wishBtn:hover i{color:#e94560}
+.info{padding:1rem}
+.name{font-size:0.9rem;font-weight:600;margin-bottom:4px}
+.brand{font-size:0.78rem;color:#888;margin-bottom:8px}
+.footer{display:flex;align-items:center;justify-content:space-between}
+.price{font-size:1.05rem;font-weight:700}
+.oldPrice{font-size:0.78rem;color:#888;text-decoration:line-through;margin-left:4px}
+.stars i{color:#f5a623;font-size:0.75rem}
+.addCart{width:100%;background:#1a1a2e;color:#fff;border:none;padding:0.55rem;border-radius:8px;margin-top:0.75rem;font-size:0.85rem;font-weight:600;transition:background 0.2s;display:flex;align-items:center;justify-content:center;gap:6px}
+.addCart:hover{background:#e94560}
+.added{background:#27ae60!important}

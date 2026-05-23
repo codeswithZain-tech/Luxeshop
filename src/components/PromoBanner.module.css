@@ -1,0 +1,7 @@
+.banner{margin:0 2rem;border-radius:18px;background:linear-gradient(135deg,#f5a623,#f0652e);padding:2rem;display:flex;justify-content:space-between;align-items:center}
+.banner h2{color:#fff;font-size:1.6rem;font-weight:800;margin-bottom:0.4rem}
+.banner p{color:rgba(255,255,255,0.85);font-size:0.9rem}
+.right{text-align:right}
+.discount{font-size:3.5rem;font-weight:900;color:#fff;line-height:1}
+.right span{display:block;color:rgba(255,255,255,0.8);font-size:0.85rem}
+.btn{background:#fff;color:#f0652e;border:none;padding:0.6rem 1.5rem;border-radius:9px;font-weight:700;margin-top:0.75rem;font-size:0.9rem}
